@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zero24092/zero24092/main/banner.svg" width="100%" alt="KIT" />
+<img src="https://raw.githubusercontent.com/IIIKITIII/IIIKITIII/main/banner.svg" width="100%" alt="KIT" />
 
 **Собираю прикладные инструменты для Windows — от установщиков до мелкой автоматизации.**
 Люблю, когда программа запускается, делает дело и обновляется сама.
 
-<a href="https://github.com/zero24092?tab=repositories"><img src="https://img.shields.io/badge/-Projects-FFB547?style=for-the-badge&logo=github&logoColor=14060A" alt="Projects" /></a>
-<a href="https://github.com/zero24092/components-installer/releases/latest"><img src="https://img.shields.io/badge/-Latest_release-3A1E22?style=for-the-badge&logo=github&logoColor=FFB547" alt="Release" /></a>
+<a href="https://github.com/IIIKITIII?tab=repositories"><img src="https://img.shields.io/badge/-Projects-FFB547?style=for-the-badge&logo=github&logoColor=14060A" alt="Projects" /></a>
+<a href="https://github.com/IIIKITIII/components-installer/releases/latest"><img src="https://img.shields.io/badge/-Latest_release-3A1E22?style=for-the-badge&logo=github&logoColor=FFB547" alt="Release" /></a>
 
 </div>
 
@@ -53,12 +53,12 @@ Visual C++, DirectX, .NET, Java и WebView2, умеет удалять и вед
 | **Платформа** | Windows 10 / 11, x64 |
 | **Сборка** | портативная, без установки |
 | **Обновления** | самообновление через GitHub Releases |
-| **Версия** | <img src="https://img.shields.io/github/v/release/zero24092/components-installer?style=flat-square&color=FFB547&labelColor=3A1E22" /> |
+| **Версия** | <img src="https://img.shields.io/github/v/release/IIIKITIII/components-installer?style=flat-square&color=FFB547&labelColor=3A1E22" /> |
 
-<a href="https://github.com/zero24092/components-installer">
+<a href="https://github.com/IIIKITIII/components-installer">
   <img src="https://img.shields.io/badge/открыть_репозиторий-FFB547?style=for-the-badge&logo=github&logoColor=14060A" />
 </a>
-<a href="https://github.com/zero24092/components-installer/releases/latest">
+<a href="https://github.com/IIIKITIII/components-installer/releases/latest">
   <img src="https://img.shields.io/badge/скачать_последнюю-3A1E22?style=for-the-badge&logo=github&logoColor=FFB547" />
 </a>
 
