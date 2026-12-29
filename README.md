@@ -21,8 +21,9 @@
 
 ## 📊 GitHub-статистика
 
-<img src="https://github-readme-stats.vercel.app/api?username=IIIKITIII&show_icons=true&theme=tokyonight&hide_border=true&locale=ru" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IIIKITIII&layout=compact&theme=tokyonight&hide_border=true&locale=ru" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IIIKITIII&theme=tokyonight" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=IIIKITIII&theme=tokyonight&utcOffset=5" alt="Productive Time" />
+
 <img src="https://streak-stats.demolab.com?user=IIIKITIII&theme=tokyonight&hide_border=true&locale=ru" alt="GitHub Streak" />
 
 </div>
@@ -31,9 +32,10 @@
 
 <div align="center">
 
-## 🏆 Достижения
+## 🧩 Языки
 
-<img src="https://github-profile-trophy.vercel.app/?username=IIIKITIII&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophy" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IIIKITIII&theme=tokyonight" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IIIKITIII&theme=tokyonight" alt="Most commit language" />
 
 </div>
 
