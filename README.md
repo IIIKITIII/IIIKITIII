@@ -9,6 +9,9 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=IIIKITIII&style=for-the-badge&color=2E9EF7" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/IIIKITIII?style=for-the-badge&color=2E9EF7&label=Followers" alt="Followers" />
+<img src="https://img.shields.io/github/stars/IIIKITIII?style=for-the-badge&color=2E9EF7&label=Stars" alt="Stars" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/IIIKITIII&query=$.public_repos&label=Repositories&style=for-the-badge&color=2E9EF7" alt="Repositories" />
 
 </div>
 
@@ -18,11 +21,19 @@
 
 ## 📊 GitHub-статистика
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IIIKITIII&show_icons=true&theme=tokyonight&hide_border=true&locale=ru)
+<img src="https://github-readme-stats.vercel.app/api?username=IIIKITIII&show_icons=true&theme=tokyonight&hide_border=true&locale=ru" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IIIKITIII&layout=compact&theme=tokyonight&hide_border=true&locale=ru" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com?user=IIIKITIII&theme=tokyonight&hide_border=true&locale=ru" alt="GitHub Streak" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=IIIKITIII&theme=tokyonight&hide_border=true&locale=ru)
+</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IIIKITIII&layout=compact&theme=tokyonight&hide_border=true&locale=ru)
+---
+
+<div align="center">
+
+## 🏆 Достижения
+
+<img src="https://github-profile-trophy.vercel.app/?username=IIIKITIII&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophy" />
 
 </div>
 
@@ -32,7 +43,27 @@
 
 ## 📈 Активность
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=IIIKITIII&theme=tokyo-night&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IIIKITIII&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📌 Сводка профиля
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IIIKITIII&theme=tokyonight" alt="Profile Summary" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🐍 Змейка коммитов
+
+<img src="https://raw.githubusercontent.com/IIIKITIII/IIIKITIII/output/github-snake.svg" alt="Snake animation" />
 
 </div>
 
